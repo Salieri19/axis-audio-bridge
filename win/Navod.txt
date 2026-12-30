@@ -1,0 +1,7 @@
+Spotify na AXIS • Windows 11 x64 • skúšobná verzia
+Rozbaľte ZIP do zapisovateľného priečinka. Nainštalujte Python 3.12 x64 z python.org vrátane py launcher a Tcl/Tk. Dvojklik na Spustit.cmd vytvorí miestne prostredie a stiahne závislosti z PyPI. Nevyžaduje FFmpeg.
+Zadajte IP a prihlásenie AXIS. Pred potvrdením porovnajte odtlačok certifikátu s tým v prehliadači.
+V nastaveniach Windows v časti Systém > Zvuk > Zmiešavač hlasitosti priraďte Chrome samostatný stereo výstup. V programe vyberte rovnaký výstup. Prenáša sa všetok zvuk tohto výstupu vrátane hovorov. Prenos je nešifrovaný HTTP, používajte iba v dôveryhodnej LAN.
+Kliknite na Spustiť prenos. V AXIS Audio Player pridajte skopírovanú URL ako webové rádio a spustite ho. Spotify otvorte v Chrome. Ak sa IP počítača zmení, aktualizujte URL rádia.
+Ak firewall blokuje prehrávanie, vo wf.msc vytvorte vlastné prichádzajúce pravidlo iba pre .venv\Scripts\python.exe, TCP 8095, vzdialenú IP reproduktora a súkromný profil. Po použití ho vypnite. Automatická správa firewallu a priamy VAPIX prenos sú iba v Linuxe.
+Zatvorením okna zastavíte server. Nastavenie dB mení reproduktor aj po skončení programu.

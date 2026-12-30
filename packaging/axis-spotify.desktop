@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Spotify na AXIS
+Exec=/usr/bin/axis-spotify
+Icon=audio-speakers
+Terminal=false
+Categories=AudioVideo;Audio;
