@@ -1,4 +1,4 @@
-# Axis Audio Bridge
+# Axis Audio Bridge to Spotify 
 
 Play browser audio on a compatible AXIS speaker. Tested on openSUSE Leap 16.1 with the AXIS C1004-E. Independent project, unaffiliated with AXIS or Spotify.
 
